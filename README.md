@@ -16,5 +16,5 @@ depois dos labs do LabEx.
 ## Como rodar
 
 ```bash
-python3 secret_number.py
+python3 filename.py
 ```
