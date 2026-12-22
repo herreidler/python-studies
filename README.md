@@ -1,8 +1,6 @@
+
 # python-studies
 My first miles on the Python road
-
-
-# python-studies
 
 Repositório dos meus estudos de Python: códigos que pratico no VS Code
 depois dos labs do LabEx.
