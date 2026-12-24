@@ -1,24 +1,27 @@
 
 # python-studies
-My first miles on the Python road
 
-Repositório dos meus estudos de Python: códigos que pratico no VS Code
-depois dos labs do LabEx.
+> *My first miles on the Python road.*
 
-## Conteúdo (pastas)
+Repositório dedicado aos meus estudos de Python: exercícios e pequenos projetos que pratico no VS Code após os laboratórios do **LabEx**.
 
-- /games    # Pasta com códigos baseados em jogos simples
-- /math     # Pasta de códigos que envolvem matemática
-- /loops    # Diversos exemplos de loops 
+## Estrutura do repositório
 
+| Pasta | Descrição |
+| :--- | :--- |
+| `/games` | Códigos baseados em jogos simples |
+| `/math` | Exercícios envolvendo matemática (ex.: números primos) |
+| `/loops` | *(em breve)* Exemplos e práticas com laços de repetição |
 
+## O que aprendi até agora
 
-## O que aprendi
+- Fundamentos de lógica condicional com `if` e `else`
+- Geração e manipulação de números aleatórios
+- Lógica matemática básica (como verificação de números primos)
 
-- Fundamentos essenciais utlizando if e else, trabalho com o número aleatório
+## Como executar
 
-## Como rodar
+No terminal, navegue até a pasta desejada e execute:
 
 ```bash
-python3 filename.py
-```
+python3 nome_do_arquivo.py
