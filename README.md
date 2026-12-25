@@ -11,7 +11,7 @@ Repositório dedicado aos meus estudos de Python: exercícios e pequenos projeto
 | :--- | :--- |
 | `/games` | Códigos baseados em jogos simples |
 | `/math` | Exercícios envolvendo matemática (ex.: números primos) |
-| `/loops` | *(em breve)* Exemplos e práticas com laços de repetição |
+| `/loops` | Exemplos e práticas com laços de repetição |
 
 ## O que aprendi até agora
 
