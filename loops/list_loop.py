@@ -1,3 +1,5 @@
+"""Iterate through a list of fruits and print a message for each."""
+
 fruits = [
     "apple",
     "banana",
