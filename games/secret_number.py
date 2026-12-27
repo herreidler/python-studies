@@ -1,4 +1,4 @@
-"""Docstring is not empty anymore"""
+"""Game to guess a secret number"""
 
 import random
 
