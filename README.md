@@ -16,6 +16,8 @@ Repositório dedicado aos meus estudos de Python: exercícios e pequenos projeto
 ## O que aprendi até agora
 
 - Fundamentos de lógica condicional com `if` e `else`
+- iteração com strings e listas
+- Uso de prints com range
 - Geração e manipulação de números aleatórios
 - Lógica matemática básica (como verificação de números primos)
 
