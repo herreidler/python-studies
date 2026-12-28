@@ -1,4 +1,4 @@
-"""Don't ask me docstring again!"""
+"""This program checks if a number is prime or not."""
 
 print("Let's find out if a number is prime or not!")
 
