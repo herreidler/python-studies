@@ -12,6 +12,7 @@ Repositório dedicado aos meus estudos de Python: exercícios e pequenos projeto
 | `/games` | Códigos baseados em jogos simples |
 | `/math` | Exercícios envolvendo matemática (ex.: números primos) |
 | `/loops` | Exemplos e práticas com laços de repetição |
+| `/conditionals` | Exercises practicing decision-making in Python using if, elif, and else statements |
 
 ## O que aprendi até agora
 
