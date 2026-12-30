@@ -26,6 +26,7 @@ Repositório dedicado aos meus estudos de Python: exercícios e pequenos projeto
 
 - Fundamentos de lógica condicional com `if`, `elif` e `else`
 - Iteração com strings e listas
+- Controle de fluxo e laços de repetição usando o `while
 - Uso de `print` com `range`
 - Geração e manipulação de números aleatórios
 - Lógica matemática básica (como verificação de números primos)
@@ -58,6 +59,7 @@ Repository dedicated to my Python studies: exercises and small projects that I p
 
 - Fundamentals of conditional logic with `if`, `elif`, and `else`
 - Iterating over strings and lists
+- Control flow and looping structures using `while
 - Using `print` with `range`
 - Generating and working with random numbers
 - Basic math logic (such as prime number checking)
