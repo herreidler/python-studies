@@ -1,4 +1,4 @@
-
+"""Count from 0 to 4 using a while loop and break statement."""
 
 count = 0
 
